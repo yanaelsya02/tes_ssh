@@ -6,6 +6,6 @@
     <title>Document</title>
 </head>
 <body>
-    hallo, saat nya belajat SSH untuk uts yaa
+    hallo, saat nya belajat SSH
 </body>
 </html>
